@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 09d6c3bd-78f9-438a-8a8f-f8168d3b28a9
+
+localResources:
+  collections:
+    - ../docs/SeminarKu API v1
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/SeminarKu API v1: e00da182-10a1-413a-85db-44addb2ec238

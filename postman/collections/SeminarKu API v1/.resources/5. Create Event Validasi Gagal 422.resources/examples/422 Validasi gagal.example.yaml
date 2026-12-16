@@ -1,0 +1,30 @@
+$kind: http-example
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+request:
+  url: "{{base_url}}/events"
+  method: POST
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "nama_event": "",
+        "kategori_event_id": 999,
+        "tanggal_mulai": "2027-02-10 10:00:00",
+        "tanggal_selesai": "2027-02-09 10:00:00",
+        "kuota": 0,
+        "harga_tiket": -5000,
+        "status": "archived"
+      }
+response:
+  statusCode: 422
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":false,"message":"Validasi gagal.","data":{"nama_event":["Nama event wajib diisi."],"kuota":["Kuota minimal 1."]}}'
+order: 1000

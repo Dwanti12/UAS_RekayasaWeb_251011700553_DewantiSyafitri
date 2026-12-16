@@ -1,0 +1,26 @@
+$kind: http-request
+url: "{{base_url}}/events"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "kategori_event_id": 1,
+      "nama_event": "Seminar Keamanan Siber 2027",
+      "deskripsi": "Mengenal ancaman siber.",
+      "lokasi": "Aula Kampus, Surabaya",
+      "tanggal_mulai": "2027-02-20 09:00:00",
+      "tanggal_selesai": "2027-02-20 15:00:00",
+      "kuota": 150,
+      "harga_tiket": 75000,
+      "status": "open"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/4. Create Event Sukses.resources/examples
+order: 5000

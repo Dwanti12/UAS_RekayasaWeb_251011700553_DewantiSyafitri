@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{base_url}}/logout"
+method: POST
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/9. Logout.resources/examples
+order: 10000

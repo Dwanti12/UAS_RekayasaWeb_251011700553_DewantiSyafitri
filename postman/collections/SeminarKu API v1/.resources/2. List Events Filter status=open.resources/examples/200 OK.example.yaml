@@ -1,0 +1,17 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/events?status=open&search=laravel&per_page=5"
+  method: GET
+  headers:
+    Accept: application/json
+  queryParams:
+    status: open
+    search: laravel
+    per_page: "5"
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Daftar event berhasil diambil.","data":[],"meta":{"current_page":1,"per_page":5,"total":1,"last_page":1}}'
+order: 1000

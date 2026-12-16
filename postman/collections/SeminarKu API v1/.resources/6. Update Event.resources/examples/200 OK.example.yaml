@@ -1,0 +1,31 @@
+$kind: http-example
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+request:
+  url: "{{base_url}}/events/4"
+  method: PUT
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+  body:
+    type: json
+    content: |-
+      {
+        "kategori_event_id": 1,
+        "nama_event": "Seminar Keamanan Siber 2027",
+        "lokasi": "Aula Kampus, Surabaya",
+        "tanggal_mulai": "2027-02-20 09:00:00",
+        "tanggal_selesai": "2027-02-20 15:00:00",
+        "kuota": 120,
+        "harga_tiket": 90000,
+        "status": "open"
+      }
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Event berhasil diperbarui.","data":{"id":4,"kuota":120,"harga_tiket":90000}}'
+order: 1000

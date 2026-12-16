@@ -1,0 +1,13 @@
+$kind: http-example
+request:
+  url: "{{base_url}}/events/1/check"
+  method: GET
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Event bisa didaftar.","data":{"event_id":1,"status":"open","kuota":100,"terpakai":2,"sisa_kuota":98,"bisa_daftar":true,"alasan":[]}}'
+order: 1000

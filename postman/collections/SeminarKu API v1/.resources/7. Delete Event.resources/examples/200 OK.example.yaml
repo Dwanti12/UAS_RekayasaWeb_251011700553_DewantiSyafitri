@@ -1,0 +1,17 @@
+$kind: http-example
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+request:
+  url: "{{base_url}}/events/4"
+  method: DELETE
+  headers:
+    Accept: application/json
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Event berhasil dihapus.","data":null}'
+order: 1000

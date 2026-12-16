@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{base_url}}/events"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "nama_event": "",
+      "kategori_event_id": 999,
+      "tanggal_mulai": "2027-02-10 10:00:00",
+      "tanggal_selesai": "2027-02-09 10:00:00",
+      "kuota": 0,
+      "harga_tiket": -5000,
+      "status": "archived"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{token}}"
+examples: ./.resources/5. Create Event Validasi Gagal 422.resources/examples
+order: 6000

@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/events/1"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/3. Detail Event.resources/examples
+order: 4000

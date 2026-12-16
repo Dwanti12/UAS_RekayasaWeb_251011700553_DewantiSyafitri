@@ -1,0 +1,5 @@
+$kind: collection
+description: "REST API SeminarKu. Format: { success, message, data }. Jalankan Login Admin dulu biar token ke-save."
+variables:
+  base_url: http://127.0.0.1:8000/api/v1
+  token: ""

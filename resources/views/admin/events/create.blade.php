@@ -1,0 +1,4 @@
+<x-app-layout>
+    <x-slot name="header"><h2 class="flex items-center gap-3 text-xl font-semibold tracking-tight text-slate-800"><span class="h-6 w-1.5 rounded-full bg-pink-400"></span>Tambah Event Baru 🌸</h2></x-slot>
+    <div class="bg-gradient-to-b from-pink-50/60 to-white py-8"><div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8"><div class="overflow-hidden rounded-2xl border border-pink-100 bg-white shadow-sm"><div class="bg-gradient-to-r from-pink-50 to-rose-100 px-6 py-4"><h3 class="font-semibold text-slate-800">Form Event</h3><p class="text-sm text-slate-500">Lengkapi data seminar di bawah ini.</p></div><form method="POST" action="{{ route('admin.events.store') }}" class="p-6">@csrf @include('admin.events._form')</form></div></div></div>
+</x-app-layout>

@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/events/1/check"
+method: GET
+headers:
+  Accept: application/json
+examples: ./.resources/8. Check Aturan Bisnis.resources/examples
+order: 9000

@@ -1,0 +1,11 @@
+$kind: http-example
+request:
+  url: ""
+  method: GET
+response:
+  statusCode: 201
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Event berhasil ditambahkan.","data":{"id":4,"nama_event":"Seminar Keamanan Siber 2027","slug":"seminar-keamanan-siber-2027","status":"open","sisa_kuota":150}}'
+order: 1000

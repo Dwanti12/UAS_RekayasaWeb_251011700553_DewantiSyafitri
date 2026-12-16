@@ -1,0 +1,11 @@
+$kind: http-example
+request:
+  url: ""
+  method: GET
+response:
+  statusCode: 401
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":false,"message":"Belum login. Sertakan token Bearer yang valid.","data":null}'
+order: 2000

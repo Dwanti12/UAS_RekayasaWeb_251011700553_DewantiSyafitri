@@ -1,0 +1,23 @@
+$kind: http-request
+url: "{{base_url}}/login"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "email": "admin@seminarku.test",
+      "password": "password123"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      const json = pm.response.json();
+      if (json.success && json.data && json.data.token) {
+        pm.collectionVariables.set('token', json.data.token);
+      }
+    language: text/javascript
+examples: ./.resources/0. Login Admin.resources/examples
+order: 1000

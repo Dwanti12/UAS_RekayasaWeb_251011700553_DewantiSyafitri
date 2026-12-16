@@ -1,0 +1,11 @@
+$kind: http-request
+url: "{{base_url}}/events?status=open&search=laravel&per_page=5"
+method: GET
+headers:
+  Accept: application/json
+queryParams:
+  status: open
+  search: laravel
+  per_page: "5"
+examples: ./.resources/2. List Events Filter status=open.resources/examples
+order: 3000

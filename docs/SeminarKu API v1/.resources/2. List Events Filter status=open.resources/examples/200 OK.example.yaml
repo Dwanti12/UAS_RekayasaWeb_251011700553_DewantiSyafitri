@@ -1,0 +1,11 @@
+$kind: http-example
+request:
+  url: ""
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Daftar event berhasil diambil.","data":[],"meta":{"current_page":1,"per_page":5,"total":1,"last_page":1}}'
+order: 1000

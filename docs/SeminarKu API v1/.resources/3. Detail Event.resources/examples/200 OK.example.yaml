@@ -1,0 +1,11 @@
+$kind: http-example
+request:
+  url: ""
+  method: GET
+response:
+  statusCode: 200
+  statusText: OK
+  body:
+    type: text
+    content: '{"success":true,"message":"Detail event berhasil diambil.","data":{"id":1,"nama_event":"Seminar Web Development dengan Laravel","status":"open","sisa_kuota":98}}'
+order: 1000
